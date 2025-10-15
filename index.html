@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark/Light Mode</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Chocoo Store</h1>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Shop</a>
+          <a href="#">Cart</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div><button id="toggleBtn">Switch Mode</button></div>
+      </header>
+
+      <section class="products">
+        <h2>Featured Products</h2>
+        <div class="product-list">
+          <div class="product-card">
+            <img
+              src="https://media.istockphoto.com/id/513932034/photo/french-mousse-cake-covered-with-chocolate-glaze.webp?s=2048x2048&w=is&k=20&c=ZYDjbYEshx3m9wx5morINLMC_Xm53KfHYMGfuh7gYDg="
+              alt="Chocolate Bar"
+            />
+            <h3>Classic Chocolate Bar</h3>
+            <p>Rich, creamy milk chocolate made from the finest cocoa beans.</p>
+            <span class="price">$4.99</span>
+            <button>Add to Cart</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80"
+              alt="Dark Chocolate"
+            />
+            <h3>Dark Chocolate</h3>
+            <p>
+              Intense dark chocolate with 70% cocoa for true chocolate lovers.
+            </p>
+            <span class="price">$5.99</span>
+            <button>Add to Cart</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80"
+              alt="Chocolate Truffles"
+            />
+            <h3>Chocolate Truffles</h3>
+            <p>Decadent truffles with a smooth, creamy filling.</p>
+            <span class="price">$8.99</span>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items">
+          <p>Your cart is empty.</p>
+        </div>
+        <button id="checkoutBtn">Checkout</button>
+      </section>
+
+      <footer>
+        <p>&copy; 2024 Chocooo Store. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+<script src="./script.js"></script> 
+</html>
